@@ -1,0 +1,2 @@
+#define IDR_FUN_GIF 101
+#define IDR_FUN_MP3 102

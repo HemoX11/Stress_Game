@@ -1,0 +1,3 @@
+#include  "resource.h"
+IDR_FUN_GIF RCDATA "fun.gif"
+IDR_FUN_MP3 RCDATA "fun.mp3"
